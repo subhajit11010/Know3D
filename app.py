@@ -42,6 +42,11 @@ def predict():
         generate3D(detections)
         return jsonify({"message": "Prediction completed successfully!"}), 200
 
+
+@app.route('/tic', methods=['POST'])
+def tac():
+    return jsonify({"message": "Hoorayy"}), 200
+
 if __name__ == '__main__':
     app.run(debug=True)
 
