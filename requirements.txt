@@ -1,0 +1,7 @@
+trimesh
+manifold3d
+Pillow
+inference-sdk
+flask
+opencv-python
+flask-cors
