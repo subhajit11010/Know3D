@@ -43,7 +43,7 @@ def predict():
         return jsonify({"message": "Prediction completed successfully!"}), 200
 
 
-@app.route('/tic', methods=['POST'])
+@app.route('/tic', methods=['GET'])
 def tac():
     return jsonify({"message": "Hoorayy"}), 200
 
